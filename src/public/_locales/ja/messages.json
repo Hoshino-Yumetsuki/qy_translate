@@ -430,5 +430,62 @@
     },
     "__restoring__": {
         "message": "復元中..."
+    },
+    "__floatingBall__": {
+        "message": "フローティングボール"
+    },
+    "__defaultSide__": {
+        "message": "デフォルト位置"
+    },
+    "__leftSide__": {
+        "message": "左"
+    },
+    "__rightSide__": {
+        "message": "右"
+    },
+    "__transStyle__": {
+        "message": "翻訳スタイル"
+    },
+    "__displayMode__": {
+        "message": "表示モード"
+    },
+    "__bilingual__": {
+        "message": "バイリンガル"
+    },
+    "__targetOnly__": {
+        "message": "翻訳のみ"
+    },
+    "__dimOriginal__": {
+        "message": "原文を薄く表示"
+    },
+    "__dimOriginalHint__": {
+        "message": "バイリンガルモードで原文を薄く表示し、翻訳を強調します"
+    },
+    "__styleNone__": {
+        "message": "なし"
+    },
+    "__styleUnderline__": {
+        "message": "下線"
+    },
+    "__styleDashed__": {
+        "message": "破線"
+    },
+    "__styleDotted__": {
+        "message": "点線"
+    },
+    "__styleHighlight__": {
+        "message": "ハイライト"
+    },
+    "__styleMarker__": {
+        "message": "マーカー"
+    },
+    "__styleBgColor__": {
+        "message": "背景色"
+    },
+    "__styleBorder__": {
+        "message": "左ボーダー"
+    },
+    "__styleBlur__": {
+        "message": "ぼかし"
     }
 }

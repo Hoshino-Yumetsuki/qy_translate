@@ -434,5 +434,62 @@
     },
     "__restoring__": {
         "message": "还原中..."
+    },
+    "__floatingBall__": {
+        "message": "悬浮球"
+    },
+    "__defaultSide__": {
+        "message": "默认吸附位置"
+    },
+    "__leftSide__": {
+        "message": "左侧"
+    },
+    "__rightSide__": {
+        "message": "右侧"
+    },
+    "__transStyle__": {
+        "message": "译文样式"
+    },
+    "__displayMode__": {
+        "message": "显示模式"
+    },
+    "__bilingual__": {
+        "message": "双语"
+    },
+    "__targetOnly__": {
+        "message": "仅译文"
+    },
+    "__dimOriginal__": {
+        "message": "淡化原文"
+    },
+    "__dimOriginalHint__": {
+        "message": "双语模式下原文变淡，突出译文"
+    },
+    "__styleNone__": {
+        "message": "无样式"
+    },
+    "__styleUnderline__": {
+        "message": "下划线"
+    },
+    "__styleDashed__": {
+        "message": "虚线"
+    },
+    "__styleDotted__": {
+        "message": "点线"
+    },
+    "__styleHighlight__": {
+        "message": "高亮"
+    },
+    "__styleMarker__": {
+        "message": "马克笔"
+    },
+    "__styleBgColor__": {
+        "message": "背景色"
+    },
+    "__styleBorder__": {
+        "message": "左边框"
+    },
+    "__styleBlur__": {
+        "message": "模糊"
     }
 }

@@ -430,5 +430,62 @@
     },
     "__restoring__": {
         "message": "Restauration en cours..."
+    },
+    "__floatingBall__": {
+        "message": "Boule flottante"
+    },
+    "__defaultSide__": {
+        "message": "Position par défaut"
+    },
+    "__leftSide__": {
+        "message": "Gauche"
+    },
+    "__rightSide__": {
+        "message": "Droite"
+    },
+    "__transStyle__": {
+        "message": "Style de traduction"
+    },
+    "__displayMode__": {
+        "message": "Mode d'affichage"
+    },
+    "__bilingual__": {
+        "message": "Bilingue"
+    },
+    "__targetOnly__": {
+        "message": "Traduction seule"
+    },
+    "__dimOriginal__": {
+        "message": "Atténuer l'original"
+    },
+    "__dimOriginalHint__": {
+        "message": "Atténue le texte original en mode bilingue pour mettre en valeur la traduction"
+    },
+    "__styleNone__": {
+        "message": "Aucun"
+    },
+    "__styleUnderline__": {
+        "message": "Souligné"
+    },
+    "__styleDashed__": {
+        "message": "Tirets"
+    },
+    "__styleDotted__": {
+        "message": "Pointillés"
+    },
+    "__styleHighlight__": {
+        "message": "Surligné"
+    },
+    "__styleMarker__": {
+        "message": "Marqueur"
+    },
+    "__styleBgColor__": {
+        "message": "Arrière-plan"
+    },
+    "__styleBorder__": {
+        "message": "Bordure gauche"
+    },
+    "__styleBlur__": {
+        "message": "Flou"
     }
 }

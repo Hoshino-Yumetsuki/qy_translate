@@ -4,18 +4,18 @@
 
     <!-- 悬浮球设置 -->
     <section class="page-trans-section">
-      <h3 class="section-title">{{ geti18nMsg('__floatingBall__') || '悬浮球' }}</h3>
+      <h3 class="section-title">{{ geti18nMsg('__floatingBall__') }}</h3>
       <div class="section-body">
         <div class="setting-row">
-          <span class="setting-label">{{ geti18nMsg('__showFloatingBall__') || '显示悬浮球' }}</span>
+          <span class="setting-label">{{ geti18nMsg('__showFloatingBall__') }}</span>
           <x-switch v-model="hook.OP.conf.C.fbVisible" @change="hook.OP.conf.changeFbVisible" />
         </div>
         <div class="setting-row">
-          <span class="setting-label">{{ geti18nMsg('__defaultSide__') || '默认吸附位置' }}</span>
+          <span class="setting-label">{{ geti18nMsg('__defaultSide__') }}</span>
           <div class="radio-group">
-            <x-radio v-model="hook.OP.conf.C.fbDefaultSide" label="left" @change="hook.OP.conf.changeFbSide">{{ geti18nMsg('__leftSide__') || '左侧' }}</x-radio>
+            <x-radio v-model="hook.OP.conf.C.fbDefaultSide" label="left" @change="hook.OP.conf.changeFbSide">{{ geti18nMsg('__leftSide__') }}</x-radio>
             <x-size-box width="20px" />
-            <x-radio v-model="hook.OP.conf.C.fbDefaultSide" label="right" @change="hook.OP.conf.changeFbSide">{{ geti18nMsg('__rightSide__') || '右侧' }}</x-radio>
+            <x-radio v-model="hook.OP.conf.C.fbDefaultSide" label="right" @change="hook.OP.conf.changeFbSide">{{ geti18nMsg('__rightSide__') }}</x-radio>
           </div>
         </div>
       </div>
@@ -23,14 +23,14 @@
 
     <!-- 译文样式 -->
     <section class="page-trans-section">
-      <h3 class="section-title">{{ geti18nMsg('__transStyle__') || '译文样式' }}</h3>
+      <h3 class="section-title">{{ geti18nMsg('__transStyle__') }}</h3>
       <div class="section-body">
         <div class="setting-row">
-          <span class="setting-label">{{ geti18nMsg('__displayMode__') || '显示模式' }}</span>
+          <span class="setting-label">{{ geti18nMsg('__displayMode__') }}</span>
           <div class="radio-group">
-            <x-radio v-model="hook.OP.conf.C.pageTransDisplayMode" label="bilingual" @change="hook.OP.conf.changePageTransDisplayMode">{{ geti18nMsg('__bilingual__') || '双语' }}</x-radio>
+            <x-radio v-model="hook.OP.conf.C.pageTransDisplayMode" label="bilingual" @change="hook.OP.conf.changePageTransDisplayMode">{{ geti18nMsg('__bilingual__') }}</x-radio>
             <x-size-box width="20px" />
-            <x-radio v-model="hook.OP.conf.C.pageTransDisplayMode" label="targetOnly" @change="hook.OP.conf.changePageTransDisplayMode">{{ geti18nMsg('__targetOnly__') || '仅译文' }}</x-radio>
+            <x-radio v-model="hook.OP.conf.C.pageTransDisplayMode" label="targetOnly" @change="hook.OP.conf.changePageTransDisplayMode">{{ geti18nMsg('__targetOnly__') }}</x-radio>
           </div>
         </div>
 
@@ -51,9 +51,9 @@
         </div>
 
         <div class="setting-row" style="margin-top: 20px;">
-          <span class="setting-label">{{ geti18nMsg('__dimOriginal__') || '淡化原文' }}</span>
+          <span class="setting-label">{{ geti18nMsg('__dimOriginal__') }}</span>
           <x-switch v-model="hook.OP.conf.C.pageTransDimOriginal" @change="hook.OP.conf.changePageTransDimOriginal" />
-          <span class="setting-hint">{{ geti18nMsg('__dimOriginalHint__') || '双语模式下原文变淡，突出译文' }}</span>
+          <span class="setting-hint">{{ geti18nMsg('__dimOriginalHint__') }}</span>
         </div>
       </div>
     </section>
@@ -69,15 +69,15 @@ import { geti18nMsg } from '@/utils/share'
 const hook = inject('baseHook') as IOptionBaseHook
 
 const styleList = [
-  { id: 'none', label: geti18nMsg('__styleNone__') || '无样式', previewClass: 'preview-none' },
-  { id: 'underline', label: geti18nMsg('__styleUnderline__') || '下划线', previewClass: 'preview-underline' },
-  { id: 'dashed', label: geti18nMsg('__styleDashed__') || '虚线', previewClass: 'preview-dashed' },
-  { id: 'dotted', label: geti18nMsg('__styleDotted__') || '点线', previewClass: 'preview-dotted' },
-  { id: 'highlight', label: geti18nMsg('__styleHighlight__') || '高亮', previewClass: 'preview-highlight' },
-  { id: 'marker', label: geti18nMsg('__styleMarker__') || '马克笔', previewClass: 'preview-marker' },
-  { id: 'bgColor', label: geti18nMsg('__styleBgColor__') || '背景色', previewClass: 'preview-bgColor' },
-  { id: 'border', label: geti18nMsg('__styleBorder__') || '左边框', previewClass: 'preview-border' },
-  { id: 'blur', label: geti18nMsg('__styleBlur__') || '模糊', previewClass: 'preview-blur' },
+  { id: 'none', label: geti18nMsg('__styleNone__'), previewClass: 'preview-none' },
+  { id: 'underline', label: geti18nMsg('__styleUnderline__'), previewClass: 'preview-underline' },
+  { id: 'dashed', label: geti18nMsg('__styleDashed__'), previewClass: 'preview-dashed' },
+  { id: 'dotted', label: geti18nMsg('__styleDotted__'), previewClass: 'preview-dotted' },
+  { id: 'highlight', label: geti18nMsg('__styleHighlight__'), previewClass: 'preview-highlight' },
+  { id: 'marker', label: geti18nMsg('__styleMarker__'), previewClass: 'preview-marker' },
+  { id: 'bgColor', label: geti18nMsg('__styleBgColor__'), previewClass: 'preview-bgColor' },
+  { id: 'border', label: geti18nMsg('__styleBorder__'), previewClass: 'preview-border' },
+  { id: 'blur', label: geti18nMsg('__styleBlur__'), previewClass: 'preview-blur' },
 ]
 </script>
 

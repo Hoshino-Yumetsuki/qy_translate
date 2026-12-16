@@ -434,5 +434,62 @@
     },
     "__restoring__": {
         "message": "Restoring..."
+    },
+    "__floatingBall__": {
+        "message": "Floating ball"
+    },
+    "__defaultSide__": {
+        "message": "Default position"
+    },
+    "__leftSide__": {
+        "message": "Left"
+    },
+    "__rightSide__": {
+        "message": "Right"
+    },
+    "__transStyle__": {
+        "message": "Translation style"
+    },
+    "__displayMode__": {
+        "message": "Display mode"
+    },
+    "__bilingual__": {
+        "message": "Bilingual"
+    },
+    "__targetOnly__": {
+        "message": "Translation only"
+    },
+    "__dimOriginal__": {
+        "message": "Dim original"
+    },
+    "__dimOriginalHint__": {
+        "message": "Dim the original text in bilingual mode to highlight the translation"
+    },
+    "__styleNone__": {
+        "message": "None"
+    },
+    "__styleUnderline__": {
+        "message": "Underline"
+    },
+    "__styleDashed__": {
+        "message": "Dashed"
+    },
+    "__styleDotted__": {
+        "message": "Dotted"
+    },
+    "__styleHighlight__": {
+        "message": "Highlight"
+    },
+    "__styleMarker__": {
+        "message": "Marker"
+    },
+    "__styleBgColor__": {
+        "message": "Background"
+    },
+    "__styleBorder__": {
+        "message": "Left border"
+    },
+    "__styleBlur__": {
+        "message": "Blur"
     }
 }
